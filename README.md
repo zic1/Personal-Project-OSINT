@@ -77,7 +77,7 @@ For more on the API choices (including why some services were not used), see
 
 ## Built with
 
-React, TanStack Start, Vite and Tailwind CSS. The project was first set up with Lovable.
+React, TanStack Start, Vite and Tailwind CSS.
 
 ## Use of AI
 
