@@ -4,7 +4,7 @@
 
 weTrace is a simple website that checks whether an email address appears in known data
 breaches, and gives practical advice on protecting your accounts. It was made as an
-MYP5 Personal Project.
+IB Personal Project.
 
 ## Versions
 
